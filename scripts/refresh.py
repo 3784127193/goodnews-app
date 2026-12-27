@@ -582,6 +582,10 @@ def parse_items(raw: bytes, source: dict) -> list[dict]:
 
         desc_text = clean_html_text(desc_html)
         content_text = clean_html_text(content_html)
+        # Clean NASA APOD feed navigation boilerplate in RSS description
+        if source.get("id") == "nasa" and "Today's APOD" in desc_text:
+            desc_text = re.sub(r"^APOD Science APOD.*?(?:Search APOD\s*|Next\s+|Credit:?)", "", desc_text)
+            desc_text = re.sub(r"Today's APOD Archive Submissions Search APOD.*", "", desc_text).strip(" -–:\n")
         # Pick the better summary
         if len(desc_text) >= 80:
             summary = shorten(desc_text, 270)
