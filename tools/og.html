@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; background: #f7f3ea; }
+  body {
+    font-family: "Plus Jakarta Sans", "Segoe UI", Arial, sans-serif;
+    position: relative; color: #1a2a21;
+  }
+  .bg-glow-1 { position: absolute; width: 780px; height: 780px; border-radius: 50%; background: radial-gradient(circle, rgba(242,182,72,0.30), rgba(242,182,72,0)); top: -330px; left: -160px; }
+  .bg-glow-2 { position: absolute; width: 860px; height: 860px; border-radius: 50%; background: radial-gradient(circle, rgba(41,129,88,0.22), rgba(41,129,88,0)); bottom: -420px; right: -200px; }
+  .frame { position: absolute; inset: 26px; border: 1.5px solid rgba(26,42,33,0.13); border-radius: 30px; }
+  .content { position: relative; z-index: 2; padding: 64px 76px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .brand-badge { width: 52px; height: 52px; border-radius: 15px; background: #194b36; display: flex; align-items: center; justify-content: center; color: #f5be49; font-size: 30px; box-shadow: 0 8px 18px rgba(25,75,54,0.2); }
+  .brand-name { font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 30px; letter-spacing: -0.5px; color: #183326; }
+  .pill-row { display: flex; gap: 10px; }
+  .cat-pill { font-size: 14px; font-weight: 700; padding: 8px 15px; border-radius: 999px; background: #ffffff; border: 1px solid rgba(26,42,33,0.12); color: #2b4c3b; box-shadow: 0 3px 10px rgba(26,42,33,0.04); }
+  .cat-pill span { margin-right: 6px; }
+  .hero h1 { font-family: Georgia, "Times New Roman", serif; font-size: 86px; line-height: 0.98; letter-spacing: -2.6px; font-weight: 700; color: #142c20; margin-bottom: 22px; }
+  .hero h1 em { font-style: normal; color: #1f6a49; position: relative; }
+  .hero p { font-size: 25px; line-height: 1.35; color: #43564b; font-weight: 500; max-width: 920px; }
+  .bottom-row { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+  .bounty-pill { background: linear-gradient(135deg, #173e2d, #256c4e); color: #fff7e8; border-radius: 18px; padding: 18px 26px; display: flex; align-items: center; gap: 14px; box-shadow: 0 14px 30px -12px rgba(23,62,45,0.45); }
+  .bounty-pill .sun { font-size: 26px; color: #f7c351; }
+  .bounty-pill .txt { font-size: 21px; font-weight: 700; letter-spacing: -0.2px; }
+  .bounty-pill .sub { font-size: 14px; color: #cde5d8; font-weight: 500; margin-top: 2px; }
+  .domain { font-size: 17px; font-weight: 700; color: #2b5340; background: rgba(255,255,255,0.8); padding: 12px 20px; border-radius: 999px; border: 1px solid rgba(26,42,33,0.12); }
+  /* Decorative sunburst & leaf cluster */
+  .decor { position: absolute; right: 72px; top: 148px; width: 260px; height: 260px; z-index: 1; opacity: 0.95; }
+</style>
+</head>
+<body>
+  <div class="bg-glow-1"></div>
+  <div class="bg-glow-2"></div>
+  <div class="frame"></div>
+
+  <svg class="decor" viewBox="0 0 260 260" fill="none">
+    <circle cx="130" cy="130" r="118" fill="#e7b347" fill-opacity="0.16"/>
+    <circle cx="130" cy="130" r="88" fill="#f2bd4b" fill-opacity="0.32"/>
+    <circle cx="130" cy="130" r="54" fill="#f0ab2c"/>
+    <g stroke="#1f6145" stroke-width="5" stroke-linecap="round" opacity="0.65">
+      <path d="M130 6v20M130 234v20M6 130h20M234 130h20M42 42l14 14M204 204l14 14M218 42l-14 14M56 204l-14 14"/>
+    </g>
+  </svg>
+
+  <div class="content">
+    <div class="top-row">
+      <div class="brand">
+        <div class="brand-badge">☀</div>
+        <div class="brand-name">Good Only</div>
+      </div>
+      <div class="pill-row">
+        <div class="cat-pill"><span style="color:#5360d8">●</span>Science</div>
+        <div class="cat-pill"><span style="color:#2d8b57">●</span>Environment</div>
+        <div class="cat-pill"><span style="color:#e07738">●</span>Kindness</div>
+        <div class="cat-pill"><span style="color:#b98a22">●</span>Community</div>
+        <div class="cat-pill"><span style="color:#218a85">●</span>Health</div>
+      </div>
+    </div>
+
+    <div class="hero">
+      <h1>Only <em>good news.</em><br/>Zero doom.</h1>
+      <p>Real, source-linked stories of science breakthroughs, nature recovery, kindness &amp; community — refreshed automatically every 6 hours.</p>
+    </div>
+
+    <div class="bottom-row">
+      <div class="bounty-pill">
+        <span class="sun">✦</span>
+        <div>
+          <div class="txt">This app was built for poidh bounty #1627</div>
+          <div class="sub">poidh.xyz/base/bounty/1627 · Open source · MIT</div>
+        </div>
+      </div>
+      <div class="domain">3784127193.github.io/goodnews-app</div>
+    </div>
+  </div>
+</body>
+</html>
