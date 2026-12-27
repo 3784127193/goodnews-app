@@ -341,8 +341,7 @@
     if (el.storyModal.hidden) return;
     el.storyModal.hidden = true;
     state.activeModalId = null;
-    if (!el.howModal.hidden === false) document.body.classList.remove("modal-open");
-    document.body.classList.remove("modal-open");
+    if (el.howModal.hidden) document.body.classList.remove("modal-open");
     if (location.hash.indexOf("#s=") === 0) {
       try { history.replaceState(null, "", location.pathname + location.search); } catch (e) { location.hash = ""; }
     }
@@ -516,10 +515,7 @@
       if (!el.howModal.hidden) closeHowModal();
       else if (!el.storyModal.hidden) closeStoryModal();
     }
-    if (e.key === "/" && document.activeElement !== el.search && !el.storyModal.hidden === false) {
-      e.preventDefault();
-      el.search.focus();
-    } else if (e.key === "/" && document.activeElement !== el.search && el.storyModal.hidden && el.howModal.hidden) {
+    if (e.key === "/" && document.activeElement !== el.search && el.storyModal.hidden && el.howModal.hidden) {
       e.preventDefault();
       el.search.focus();
     }
