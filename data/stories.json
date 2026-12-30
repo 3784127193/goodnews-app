@@ -4,26 +4,26 @@
     "siteUrl": "https://3784127193.github.io/goodnews-app/",
     "bountyUrl": "https://poidh.xyz/base/bounty/1627",
     "repoUrl": "https://github.com/3784127193/goodnews-app",
-    "generatedAt": "2026-12-29T20:08:53Z",
+    "generatedAt": "2026-12-30T06:49:16Z",
     "refreshIntervalHours": 6,
-    "count": 208,
+    "count": 209,
     "sourcesTotal": 12,
     "sourcesOk": 11,
     "categoryCounts": {
-      "science": 38,
-      "environment": 50,
-      "kindness": 41,
-      "community": 39,
-      "health": 40
+      "science": 41,
+      "environment": 45,
+      "kindness": 42,
+      "community": 40,
+      "health": 41
     },
     "filterStats": {
       "fetched": 420,
       "nonNewsRemoved": 23,
       "clickbaitRemoved": 0,
       "negativeRemoved": 8,
-      "lowSignalRemoved": 76,
+      "lowSignalRemoved": 77,
       "duplicatesRemoved": 3,
-      "tooOldRemoved": 83
+      "tooOldRemoved": 81
     },
     "sources": [
       {
@@ -36,15 +36,15 @@
         "ok": true,
         "error": null,
         "fetched": 100,
-        "accepted": 44,
+        "accepted": 46,
         "filtered": {
           "nonNews": 5,
           "clickbait": 0,
           "negative": 0,
           "lowSignal": 0,
-          "tooOld": 51
+          "tooOld": 49
         },
-        "latencyMs": 420
+        "latencyMs": 470
       },
       {
         "id": "gnn",
@@ -64,7 +64,7 @@
           "lowSignal": 0,
           "tooOld": 0
         },
-        "latencyMs": 250
+        "latencyMs": 220
       },
       {
         "id": "gnn-health",
@@ -84,7 +84,7 @@
           "lowSignal": 0,
           "tooOld": 32
         },
-        "latencyMs": 1160
+        "latencyMs": 1400
       },
       {
         "id": "rtbc",
@@ -104,7 +104,7 @@
           "lowSignal": 0,
           "tooOld": 0
         },
-        "latencyMs": 1050
+        "latencyMs": 890
       },
       {
         "id": "optimist",
@@ -124,7 +124,7 @@
           "lowSignal": 0,
           "tooOld": 0
         },
-        "latencyMs": 710
+        "latencyMs": 260
       },
       {
         "id": "tbi",
@@ -144,7 +144,7 @@
           "lowSignal": 0,
           "tooOld": 0
         },
-        "latencyMs": 270
+        "latencyMs": 290
       },
       {
         "id": "heco",
@@ -164,7 +164,7 @@
           "lowSignal": 0,
           "tooOld": 0
         },
-        "latencyMs": 400
+        "latencyMs": 540
       },
       {
         "id": "nasa",
@@ -176,15 +176,15 @@
         "ok": true,
         "error": null,
         "fetched": 10,
-        "accepted": 6,
+        "accepted": 5,
         "filtered": {
           "nonNews": 0,
           "clickbait": 0,
           "negative": 0,
-          "lowSignal": 4,
+          "lowSignal": 5,
           "tooOld": 0
         },
-        "latencyMs": 140
+        "latencyMs": 320
       },
       {
         "id": "sciencedaily",
@@ -204,7 +204,7 @@
           "lowSignal": 23,
           "tooOld": 0
         },
-        "latencyMs": 180
+        "latencyMs": 380
       },
       {
         "id": "physorg",
@@ -224,7 +224,7 @@
           "lowSignal": 26,
           "tooOld": 0
         },
-        "latencyMs": 290
+        "latencyMs": 230
       },
       {
         "id": "un",
@@ -244,7 +244,7 @@
           "lowSignal": 0,
           "tooOld": 0
         },
-        "latencyMs": 130
+        "latencyMs": 110
       },
       {
         "id": "medxp",
@@ -264,7 +264,7 @@
           "lowSignal": 23,
           "tooOld": 0
         },
-        "latencyMs": 260
+        "latencyMs": 270
       }
     ],
     "policy": {
@@ -281,6 +281,149 @@
   },
   "stories": [
     {
+      "id": "c0574d5a58",
+      "title": "When Did Your Child Last See a Sparrow? This Tamil Nadu Man Is Helping 80+ Schools Change That",
+      "summary": "",
+      "category": "community",
+      "source": "The Better India",
+      "sourceId": "tbi",
+      "sourceUrl": "https://www.thebetterindia.com/",
+      "link": "https://thebetterindia.com/web-stories/sustainability/house-sparrow-conservation-schools-india-koodugal-trust-12960938",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/30/ws-poster-640-x-853-2026-12-30-11-26-41.png",
+      "publishedAt": "2026-12-30T05:54:07Z",
+      "curatedAt": "2026-12-30T06:49:16Z"
+    },
+    {
+      "id": "434efb255f",
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "category": "science",
+      "source": "NASA",
+      "sourceId": "nasa",
+      "sourceUrl": "https://www.nasa.gov/",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=2048&h=2048&fit=clip",
+      "publishedAt": "2026-12-30T05:05:00Z",
+      "curatedAt": "2026-12-30T06:49:16Z"
+    },
+    {
+      "id": "eb6ccb1e86",
+      "title": "Buying a Saree? Weavers Share 6 Simple Checks to Tell a Handloom From a Powerloom Copy",
+      "summary": "Two sarees hang beside each other in a textile showroom. Both feature elaborate borders, intricate motifs and beautiful colours.",
+      "category": "community",
+      "source": "The Better India",
+      "sourceId": "tbi",
+      "sourceUrl": "https://www.thebetterindia.com/",
+      "link": "https://thebetterindia.com/culture/how-to-identify-handloom-saree-vs-powerloom-keyphrase-how-to-identify-handloom-saree-12940279",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/1-2026-12-23-17-44-30.png",
+      "publishedAt": "2026-12-30T02:53:53Z",
+      "curatedAt": "2026-12-30T06:49:16Z"
+    },
+    {
+      "id": "41411a42a6",
+      "title": "Investing in planetary health could unlock $20 trillion a year by 2070, says UN report",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off.",
+      "category": "health",
+      "source": "Optimist Daily",
+      "sourceId": "optimist",
+      "sourceUrl": "https://www.optimistdaily.com/",
+      "link": "https://www.optimistdaily.com/2026/12/investing-in-planetary-health-could-unlock-20-trillion-a-year-by-2070-says-un-report-2/",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/155701407_m-1-1024x683.jpg",
+      "publishedAt": "2026-12-30T00:00:53Z",
+      "curatedAt": "2026-12-30T06:49:16Z"
+    },
+    {
+      "id": "081f8e0abb",
+      "title": "WasteBar turns cigarette butt waste into food currency in the Netherlands",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off.",
+      "category": "environment",
+      "source": "Optimist Daily",
+      "sourceId": "optimist",
+      "sourceUrl": "https://www.optimistdaily.com/",
+      "link": "https://www.optimistdaily.com/2026/12/wastebar-turns-cigarette-butt-waste-into-food-currency-in-the-netherlands-2/",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/52665676_m-1024x683.jpg",
+      "publishedAt": "2026-12-30T00:00:45Z",
+      "curatedAt": "2026-12-30T06:49:16Z"
+    },
+    {
+      "id": "c82f100334",
+      "title": "Meet the Bioloon: the biodegradable balloon aiming for shelves by 2028",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off.",
+      "category": "science",
+      "source": "Optimist Daily",
+      "sourceId": "optimist",
+      "sourceUrl": "https://www.optimistdaily.com/",
+      "link": "https://www.optimistdaily.com/2026/12/meet-the-bioloon-the-biodegradable-balloon-aiming-for-shelves-by-2028-2/",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/Depositphotos_400318604_L-1024x682.jpg",
+      "publishedAt": "2026-12-30T00:00:29Z",
+      "curatedAt": "2026-12-30T06:49:16Z"
+    },
+    {
+      "id": "94a50a6292",
+      "title": "Yale will offer free tuition to families earning under $200,000 starting in 2026",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off.",
+      "category": "science",
+      "source": "Optimist Daily",
+      "sourceId": "optimist",
+      "sourceUrl": "https://www.optimistdaily.com/",
+      "link": "https://www.optimistdaily.com/2026/12/yale-will-offer-free-tuition-to-families-earning-under-200000-starting-in-2026-2/",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/21714252_m-1024x680.jpg",
+      "publishedAt": "2026-12-30T00:00:14Z",
+      "curatedAt": "2026-12-30T06:49:16Z"
+    },
+    {
+      "id": "3c32214051",
+      "title": "How paying people to protect a rainforest is rewriting colonial history on a tiny African island",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off.",
+      "category": "science",
+      "source": "Optimist Daily",
+      "sourceId": "optimist",
+      "sourceUrl": "https://www.optimistdaily.com/",
+      "link": "https://www.optimistdaily.com/2026/12/how-paying-people-to-protect-a-rainforest-is-rewriting-colonial-history-on-a-tiny-african-island-2/",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/18012887_m-1024x678.jpg",
+      "publishedAt": "2026-12-30T00:00:11Z",
+      "curatedAt": "2026-12-30T06:49:16Z"
+    },
+    {
+      "id": "31d1028681",
+      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+      "summary": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months.",
+      "category": "science",
+      "source": "ScienceDaily",
+      "sourceId": "sciencedaily",
+      "sourceUrl": "https://www.sciencedaily.com/",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+      "image": null,
+      "publishedAt": "2026-12-29T23:18:10Z",
+      "curatedAt": "2026-12-30T06:49:16Z"
+    },
+    {
+      "id": "b2712e6787",
+      "title": "The reality of living with OCD, and why we should talk about it more",
+      "summary": "Author Meghan Cook was diagnosed with Checking and Harm OCD at age 21 and has lived with the daily realities of the disorder for over a decade.",
+      "category": "kindness",
+      "source": "Good Good Good",
+      "sourceId": "ggg",
+      "sourceUrl": "https://www.goodgoodgood.co/",
+      "link": "https://www.goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts",
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b341a9561df785cc98539b3_6b341a94351191bbb37540ef_obsessive-compulsive-disorder-finding-relief-intrusive-thoughts-featured.webp",
+      "publishedAt": "2026-12-29T20:41:00Z",
+      "curatedAt": "2026-12-30T06:49:16Z"
+    },
+    {
+      "id": "629756fc97",
+      "title": "Over 120K people have spread joy through the world’s largest happiness project",
+      "summary": "Since 2021, the Big JOY Project has encouraged people to find joy and happiness in their day through 7-minute spurts",
+      "category": "health",
+      "source": "Good Good Good",
+      "sourceId": "ggg",
+      "sourceUrl": "https://www.goodgoodgood.co/",
+      "link": "https://www.goodgoodgood.co/articles/big-joy-project-citizen-science-project",
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b34158b351191bbb374756f_6b34158ad3b0f52383bbf3d5_big-joy-project-citizen-science-project-featured.webp",
+      "publishedAt": "2026-12-29T20:21:00Z",
+      "curatedAt": "2026-12-30T06:49:16Z"
+    },
+    {
       "id": "3cdce22f0c",
       "title": "Man Seeks to Thank the Vietnamese Kids Who Mailed His Father Wartime Christmas Cards",
       "summary": "The son of a Vietnam War veteran is seeking out the authors of a collection of Christmas cards that Vietnamese schoolgirls mailed to his father in 1966.",
@@ -291,7 +434,7 @@
       "link": "https://www.goodnewsnetwork.org/man-seeks-to-thank-the-vietnamese-kids-who-mailed-his-father-wartime-christmas-cards/",
       "image": null,
       "publishedAt": "2026-12-29T19:32:17Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "cce32e3ae4",
@@ -304,7 +447,7 @@
       "link": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
       "image": null,
       "publishedAt": "2026-12-29T19:00:55Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "6300fce4ee",
@@ -317,7 +460,7 @@
       "link": "https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/historic-breakthrough.jpg",
       "publishedAt": "2026-12-29T18:40:01Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "108793dfa3",
@@ -330,7 +473,7 @@
       "link": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-develop-4d-1.jpg",
       "publishedAt": "2026-12-29T17:00:03Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "036d8c9608",
@@ -343,7 +486,7 @@
       "link": "https://medicalxpress.com/news/2026-12-chemistry-shortcut-personalized-mrna-cancer.html",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-chemistry-shortcut-t.jpg",
       "publishedAt": "2026-12-29T17:00:01Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "252588ca0c",
@@ -356,7 +499,7 @@
       "link": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/artists-impression-of-2.jpg",
       "publishedAt": "2026-12-29T16:00:10Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "c4bed470bb",
@@ -369,7 +512,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
       "image": null,
       "publishedAt": "2026-12-29T15:02:37Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "adbfdb882c",
@@ -382,7 +525,7 @@
       "link": "https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/exploring-how-solar-ra.jpg",
       "publishedAt": "2026-12-29T15:00:06Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "957292eeae",
@@ -395,7 +538,7 @@
       "link": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
       "image": null,
       "publishedAt": "2026-12-29T14:00:45Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "3c6a3f9d33",
@@ -408,7 +551,7 @@
       "link": "https://medicalxpress.com/news/2026-12-strategy-treatment-resistance-breast-cancer.html",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-identifies-new-s-1.jpg",
       "publishedAt": "2026-12-29T13:40:06Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "9c18cef1ef",
@@ -421,7 +564,7 @@
       "link": "https://thebetterindia.com/innovation/ai-device-neurodivergent-children-dtu-student-kush-garg-innovation-12960203",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/29/dtu-innovation-2026-12-29-16-09-44.png",
       "publishedAt": "2026-12-29T13:30:37Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "b3b4a5af0d",
@@ -434,7 +577,7 @@
       "link": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
       "image": null,
       "publishedAt": "2026-12-29T12:30:13Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "3e405bf82a",
@@ -447,7 +590,7 @@
       "link": "https://thebetterindia.com/changemakers/anganwadi-education-rural-india-nayi-disha-12939955",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/larsen-and-toubro-2026-12-23-16-11-41.png",
       "publishedAt": "2026-12-29T11:30:38Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "d2e8c28073",
@@ -460,7 +603,7 @@
       "link": "https://happyeconews.com/free-online-courses-for-conservation-professionals/",
       "image": "https://happyeconews.com/wp-content/uploads/2026/11/makmot-robin-KBPP21-bg3o-unsplash-1020x1024.jpg",
       "publishedAt": "2026-12-29T09:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "706039d94b",
@@ -473,7 +616,7 @@
       "link": "https://thebetterindia.com/culture/winterline-phenomenon-sunsets-travel-mussoorie-india-12959625",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/29/winterline-mussoorie-2026-12-29-13-39-58.png",
       "publishedAt": "2026-12-29T08:16:49Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "ce21c8b409",
@@ -486,7 +629,7 @@
       "link": "https://happyeconews.com/playing-reef-sounds-to-attract-fish-larvae/",
       "image": "https://happyeconews.com/wp-content/uploads/2026/11/camera-400.jpg",
       "publishedAt": "2026-12-29T07:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "fc94b16723",
@@ -499,7 +642,7 @@
       "link": "https://thebetterindia.com/impact/zero-gravity-school-transformation-the-better-india-impact-12956248",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/28/maitreyi-jichkar-2026-12-28-13-17-14.png",
       "publishedAt": "2026-12-29T06:30:38Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "5061dcb748",
@@ -512,7 +655,7 @@
       "link": "https://thebetterindia.com/web-stories/changemakers/maharashtra-couple-india-border-motorcycle-journey-12956747",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/28/couple-travels-across-india-2026-12-28-15-07-41.jpg",
       "publishedAt": "2026-12-29T05:30:37Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "3035d8a744",
@@ -525,7 +668,7 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1280&h=925&fit=clip",
       "publishedAt": "2026-12-29T05:05:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "e578c76f16",
@@ -538,7 +681,7 @@
       "link": "https://thebetterindia.com/sustainability/agastya-foundation-kuppam-barren-land-forest-science-campus-12956951",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/28/nature-classroom-for-children-2026-12-28-15-47-43.png",
       "publishedAt": "2026-12-29T02:30:37Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "ab2604907f",
@@ -551,7 +694,7 @@
       "link": "https://happyeconews.com/the-earth-prize-2027-invites-teenagers-worldwide/",
       "image": "https://happyeconews.com/wp-content/uploads/2026/12/717391-617282-Africa-Winner-Amara-Nwuneli-at-her-pilot-park-opening-with-students-in-Ikota-Nigeria.-Photo-by-Peter-Okosun-174f66-original-1760025427-a8939f-original-1795194869-1024x768.png",
       "publishedAt": "2026-12-29T01:52:39Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "ecaf4f243e",
@@ -562,9 +705,9 @@
       "sourceId": "optimist",
       "sourceUrl": "https://www.optimistdaily.com/",
       "link": "https://www.optimistdaily.com/2026/12/giant-sequoia-clones-from-3000-year-old-trees-are-taking-root-in-detroit-2/",
-      "image": "https://www.optimistdaily.com/wp-content/uploads/143151137_m-1024x683.jpg",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/11-3.png",
       "publishedAt": "2026-12-29T00:00:19Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "59243cd4d6",
@@ -575,9 +718,9 @@
       "sourceId": "optimist",
       "sourceUrl": "https://www.optimistdaily.com/",
       "link": "https://www.optimistdaily.com/2026/12/a-wireless-eye-implant-is-helping-people-with-macular-degeneration-read-again-2/",
-      "image": "https://www.optimistdaily.com/wp-content/uploads/46627293_m-1024x683.jpg",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/12-2.png",
       "publishedAt": "2026-12-29T00:00:18Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "1b5e594696",
@@ -588,9 +731,9 @@
       "sourceId": "optimist",
       "sourceUrl": "https://www.optimistdaily.com/",
       "link": "https://www.optimistdaily.com/2026/12/wet-coffee-waste-becomes-coal-grade-fuel-in-under-two-minutes-2/",
-      "image": "https://www.optimistdaily.com/wp-content/uploads/Depositphotos_831781826_L-1024x682.jpg",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/10-10.png",
       "publishedAt": "2026-12-29T00:00:06Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "389569c06e",
@@ -601,9 +744,9 @@
       "sourceId": "optimist",
       "sourceUrl": "https://www.optimistdaily.com/",
       "link": "https://www.optimistdaily.com/2026/12/researchers-build-a-hemp-plastic-that-rivals-pet-2/",
-      "image": "https://www.optimistdaily.com/wp-content/uploads/185829767_m-1024x683.jpg",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/9-10.png",
       "publishedAt": "2026-12-29T00:00:04Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "ff017373c3",
@@ -614,9 +757,9 @@
       "sourceId": "optimist",
       "sourceUrl": "https://www.optimistdaily.com/",
       "link": "https://www.optimistdaily.com/2026/12/cancer-fighting-bacteria-how-engineered-microbes-could-eat-tumors-from-the-inside-out-2/",
-      "image": "https://www.optimistdaily.com/wp-content/uploads/109015116_m-1024x576.jpg",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/8-9.png",
       "publishedAt": "2026-12-29T00:00:01Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "c7c3407714",
@@ -629,7 +772,7 @@
       "link": "https://www.goodgoodgood.co/articles/chinese-noodle-house-mahjong-club",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b32da8ffa37b64381d1a81c_6b32da8dc9ea00f6c1938274_chinese-noodle-house-mahjong-club-featured-2.webp",
       "publishedAt": "2026-12-28T22:03:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "7a31939b71",
@@ -642,7 +785,7 @@
       "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048",
       "publishedAt": "2026-12-28T20:58:44Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "84d714975c",
@@ -655,7 +798,7 @@
       "link": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
       "image": null,
       "publishedAt": "2026-12-28T20:30:32Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "4e024050d3",
@@ -668,7 +811,7 @@
       "link": "https://medicalxpress.com/news/2026-12-car-cell-therapy-insights-bone.html",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/t-cells-2.jpg",
       "publishedAt": "2026-12-28T20:27:45Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "eb36cc0021",
@@ -681,7 +824,7 @@
       "link": "https://medicalxpress.com/news/2026-12-scientists-uncover-natural-safety-mechanism.html",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/three-colorful-immune.jpg",
       "publishedAt": "2026-12-28T17:40:04Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "ce090abb45",
@@ -694,7 +837,7 @@
       "link": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
       "image": null,
       "publishedAt": "2026-12-28T16:30:32Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "bff315d0c5",
@@ -707,7 +850,7 @@
       "link": "https://medicalxpress.com/news/2026-12-scientists-nanoparticle-treatment-immune-cancer.html",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-develop-nan-2.jpg",
       "publishedAt": "2026-12-28T16:20:06Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "449ad4db67",
@@ -720,7 +863,7 @@
       "link": "https://medicalxpress.com/news/2026-12-fda-blood-accuracy-alzheimer-diagnosis.html",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/fda-cleared-blood-test.jpg",
       "publishedAt": "2026-12-28T16:00:04Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "1664432ce6",
@@ -733,7 +876,7 @@
       "link": "https://www.goodgoodgood.co/articles/top-good-news-stories-2026",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6ad666a6461776beb178f0d0_6abd690652f71d0bb969fbd6_san-antonio-wildlife-crossing-phil-hardberger-park.jpeg",
       "publishedAt": "2026-12-28T15:44:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "bece170f3a",
@@ -746,7 +889,7 @@
       "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016",
       "publishedAt": "2026-12-28T15:13:01Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "40c43835f4",
@@ -759,7 +902,7 @@
       "link": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
       "image": null,
       "publishedAt": "2026-12-28T14:00:08Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "4fddbaa9d7",
@@ -772,7 +915,7 @@
       "link": "https://thebetterindia.com/changemakers/chandrajeet-rajawat-udaipur-kingdom-of-chess-12943160",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/feature-66-2026-12-24-16-46-38.png",
       "publishedAt": "2026-12-28T13:30:38Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "292b668931",
@@ -785,7 +928,7 @@
       "link": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
       "image": null,
       "publishedAt": "2026-12-28T13:21:11Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "d759282bde",
@@ -798,7 +941,7 @@
       "link": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
       "image": null,
       "publishedAt": "2026-12-28T12:30:19Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "a84e6b14d6",
@@ -811,7 +954,7 @@
       "link": "https://thebetterindia.com/health-care/mental-health-checklist-new-year-2027-psychologist-tips-12944121",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/1-2026-12-24-15-31-47.png",
       "publishedAt": "2026-12-28T11:30:37Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "5a4af25002",
@@ -824,7 +967,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
       "image": null,
       "publishedAt": "2026-12-28T10:42:26Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "ee7c27b3d6",
@@ -837,7 +980,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
       "image": null,
       "publishedAt": "2026-12-28T09:53:23Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "e756ed8afc",
@@ -850,7 +993,7 @@
       "link": "https://happyeconews.com/why-insects-matter-to-all-vertebrate-life/",
       "image": "https://happyeconews.com/wp-content/uploads/2026/11/azuki-v-l3WLa2DQ_lI-unsplash-1024x683.jpg",
       "publishedAt": "2026-12-28T09:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "adf86722d0",
@@ -863,7 +1006,7 @@
       "link": "https://thebetterindia.com/farming/kashmir-snowfall-farmers-crops-12956351",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/28/kashmir-snowfall-for-crops-2026-12-28-16-29-22.png",
       "publishedAt": "2026-12-28T08:31:01Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "454c54afcd",
@@ -876,7 +1019,7 @@
       "link": "https://thebetterindia.com/web-stories/sustainability/reuse-household-items-gardening-12944025",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/household-items-for-gardening-2026-12-24-15-03-57.jpg",
       "publishedAt": "2026-12-28T07:15:42Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "428fec95e3",
@@ -889,7 +1032,7 @@
       "link": "https://happyeconews.com/eu-life-program-funding-for-nature-and-climate/",
       "image": "https://happyeconews.com/wp-content/uploads/2026/11/pexels-raymond-petrik-1448389535-34169880-1024x683.jpg",
       "publishedAt": "2026-12-28T07:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "52ab487e76",
@@ -902,7 +1045,7 @@
       "link": "https://thebetterindia.com/culture/udan-khatola-discarded-phone-screens-childhood-doomscrolling-12940217",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/1-2026-12-23-17-12-47.png",
       "publishedAt": "2026-12-28T06:46:36Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "1445880b7e",
@@ -915,7 +1058,7 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=1280&h=1182&fit=clip",
       "publishedAt": "2026-12-28T05:05:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "38a53d0ddf",
@@ -928,72 +1071,7 @@
       "link": "https://thebetterindia.com/startup/neurodivergent-community-shivani-modi-not-so-typical-startup-mental-health-support-12944491",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/shivani-modi-2026-12-24-16-56-09.png",
       "publishedAt": "2026-12-28T02:30:37Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
-    },
-    {
-      "id": "6fdd9cf8e5",
-      "title": "The Great Bubble Barrier: bubble curtains are intercepting 86 percent of river plastic",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet.",
-      "category": "environment",
-      "source": "Optimist Daily",
-      "sourceId": "optimist",
-      "sourceUrl": "https://www.optimistdaily.com/",
-      "link": "https://www.optimistdaily.com/2026/12/the-great-bubble-barrier-bubble-curtains-are-intercepting-86-percent-of-river-plastic-2/",
-      "image": "https://www.optimistdaily.com/wp-content/uploads/8-8.png",
-      "publishedAt": "2026-12-28T00:00:29Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
-    },
-    {
-      "id": "16c2e4ccc8",
-      "title": "How Niger restored 5 million hectares without planting a single tree",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet.",
-      "category": "environment",
-      "source": "Optimist Daily",
-      "sourceId": "optimist",
-      "sourceUrl": "https://www.optimistdaily.com/",
-      "link": "https://www.optimistdaily.com/2026/12/how-niger-restored-5-million-hectares-without-planting-a-single-tree-2/",
-      "image": "https://www.optimistdaily.com/wp-content/uploads/10-9.png",
-      "publishedAt": "2026-12-28T00:00:25Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
-    },
-    {
-      "id": "9798614b39",
-      "title": "China’s Great Green Wall turns Taklamakan desert into a growing carbon sink",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet.",
-      "category": "environment",
-      "source": "Optimist Daily",
-      "sourceId": "optimist",
-      "sourceUrl": "https://www.optimistdaily.com/",
-      "link": "https://www.optimistdaily.com/2026/12/chinas-great-green-wall-turns-taklamakan-desert-into-a-growing-carbon-sink-2/",
-      "image": "https://www.optimistdaily.com/wp-content/uploads/11-2.png",
-      "publishedAt": "2026-12-28T00:00:24Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
-    },
-    {
-      "id": "0696ad6185",
-      "title": "Mexico’s desert ecosystem is healing months after bison reintroduction",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet.",
-      "category": "environment",
-      "source": "Optimist Daily",
-      "sourceId": "optimist",
-      "sourceUrl": "https://www.optimistdaily.com/",
-      "link": "https://www.optimistdaily.com/2026/12/mexicos-desert-ecosystem-is-healing-months-after-bison-reintroduction-2/",
-      "image": "https://www.optimistdaily.com/wp-content/uploads/9-9.png",
-      "publishedAt": "2026-12-28T00:00:17Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
-    },
-    {
-      "id": "aeb598e56c",
-      "title": "The Ocean Cleanup removed a record 25 million kilos of plastic in 2025 (and they’re just getting started)",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet.",
-      "category": "environment",
-      "source": "Optimist Daily",
-      "sourceId": "optimist",
-      "sourceUrl": "https://www.optimistdaily.com/",
-      "link": "https://www.optimistdaily.com/2026/12/the-ocean-cleanup-removed-a-record-25-million-kilos-of-plastic-in-2025-and-theyre-just-getting-started-2/",
-      "image": "https://www.optimistdaily.com/wp-content/uploads/12-1.png",
-      "publishedAt": "2026-12-28T00:00:05Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "a071a67942",
@@ -1006,7 +1084,7 @@
       "link": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/",
       "image": null,
       "publishedAt": "2026-12-27T23:04:42Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "34e127c7b4",
@@ -1019,7 +1097,7 @@
       "link": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
       "image": null,
       "publishedAt": "2026-12-27T19:28:23Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "eed9841759",
@@ -1032,7 +1110,7 @@
       "link": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
       "image": null,
       "publishedAt": "2026-12-27T16:39:05Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "3f04a29fe8",
@@ -1045,7 +1123,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
       "image": null,
       "publishedAt": "2026-12-27T15:36:54Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "1a1e04437d",
@@ -1058,7 +1136,7 @@
       "link": "https://happyeconews.com/how-a-custom-home-builder-turns-a-clients-vision-into-reality/",
       "image": null,
       "publishedAt": "2026-12-27T15:06:02Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "6c685f68b0",
@@ -1071,7 +1149,7 @@
       "link": "https://thebetterindia.com/changemakers/viral-moments-of-2026-faith-in-humanity-12937341",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/22/viral-moments-of-2026-2026-12-22-18-27-59.png",
       "publishedAt": "2026-12-27T13:30:37Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "59fa3e060b",
@@ -1084,7 +1162,7 @@
       "link": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
       "image": null,
       "publishedAt": "2026-12-27T12:21:32Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "b5d5065e2c",
@@ -1097,20 +1175,7 @@
       "link": "https://thebetterindia.com/changemakers/india-water-crisis-wastewater-recycling-faecal-sludge-management-12942650",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/feature-62-2026-12-24-09-41-11.png",
       "publishedAt": "2026-12-27T06:30:38Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
-    },
-    {
-      "id": "961650fe6a",
-      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-      "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-      "category": "science",
-      "source": "NASA",
-      "sourceId": "nasa",
-      "sourceUrl": "https://www.nasa.gov/",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&h=3840&fit=clip",
-      "publishedAt": "2026-12-27T05:05:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "9517485cfb",
@@ -1123,7 +1188,7 @@
       "link": "https://thebetterindia.com/culture/tiruppur-weaver-karappan-one-leg-handloom-12940046",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/1-2026-12-23-16-54-07.png",
       "publishedAt": "2026-12-27T02:30:37Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "29ee222b8b",
@@ -1136,7 +1201,7 @@
       "link": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
       "image": null,
       "publishedAt": "2026-12-26T20:10:48Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "3b5d6e4d21",
@@ -1149,7 +1214,7 @@
       "link": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
       "image": null,
       "publishedAt": "2026-12-26T16:18:55Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "14bf734d6c",
@@ -1162,7 +1227,7 @@
       "link": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
       "image": null,
       "publishedAt": "2026-12-26T14:51:38Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "c17a49148f",
@@ -1175,7 +1240,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
       "image": null,
       "publishedAt": "2026-12-26T13:54:53Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "5eac58e75b",
@@ -1188,7 +1253,7 @@
       "link": "https://thebetterindia.com/innovation/indian-innovations-2026-real-world-solutions-12943504",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/innovations-2026-2026-12-24-13-27-06.png",
       "publishedAt": "2026-12-26T13:30:37Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "036254a432",
@@ -1201,7 +1266,7 @@
       "link": "https://www.goodgoodgood.co/articles/good-news-this-week-december-26-2026",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2f875b2a89dbe9f3bf0e80_Good-News-This-Week-December-26-2026.jpg",
       "publishedAt": "2026-12-26T13:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "023c9c00d3",
@@ -1214,7 +1279,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
       "image": null,
       "publishedAt": "2026-12-26T10:08:27Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "db5fc94c8e",
@@ -1227,20 +1292,7 @@
       "link": "https://thebetterindia.com/wildlife/king-cobra-conservation-kumaon-jignasu-dolia-wwf-india-12940942",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/feature-59-2026-12-23-20-58-02.png",
       "publishedAt": "2026-12-26T06:30:38Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
-    },
-    {
-      "id": "acfaf643d0",
-      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-      "category": "science",
-      "source": "NASA",
-      "sourceId": "nasa",
-      "sourceUrl": "https://www.nasa.gov/",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&h=1542&fit=clip",
-      "publishedAt": "2026-12-26T05:05:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "4252d73cfe",
@@ -1253,7 +1305,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
       "image": null,
       "publishedAt": "2026-12-26T04:28:36Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "3d6745fc39",
@@ -1266,7 +1318,7 @@
       "link": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
       "image": null,
       "publishedAt": "2026-12-25T19:00:31Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "0e710338b9",
@@ -1279,7 +1331,7 @@
       "link": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
       "image": null,
       "publishedAt": "2026-12-25T16:30:16Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "9e371091d5",
@@ -1292,7 +1344,7 @@
       "link": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
       "image": null,
       "publishedAt": "2026-12-25T14:00:48Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "7c92d6de9b",
@@ -1305,7 +1357,7 @@
       "link": "https://thebetterindia.com/governance/11-ias-officers-good-governance-india-2026-12939890",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/1-2026-12-23-15-55-24.png",
       "publishedAt": "2026-12-25T13:30:37Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "d458706caa",
@@ -1318,7 +1370,7 @@
       "link": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
       "image": null,
       "publishedAt": "2026-12-25T13:00:43Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "69cb3efa04",
@@ -1331,7 +1383,7 @@
       "link": "https://thebetterindia.com/impact/sonia-farheen-mumbai-mothers-startup-urthy-lemon-peel-bioenzyme-cleaners-impact-12942981",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/urthy-2026-12-24-11-45-51.png",
       "publishedAt": "2026-12-25T11:30:38Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "a3d3a8f802",
@@ -1344,7 +1396,7 @@
       "link": "https://happyeconews.com/caring-for-ennals-pool-what-a-former-cornish-clay-pit-taught-us-about-helping-nature-recover/",
       "image": "https://happyeconews.com/wp-content/uploads/2026/12/20260921_163257-1-1024x768.jpg",
       "publishedAt": "2026-12-25T09:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "3fdb1834aa",
@@ -1357,7 +1409,7 @@
       "link": "https://thebetterindia.com/innovation/snake-inspired-rescue-robot-vasuki-noida-students-ndrf-12940437",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/feature-55-2026-12-23-18-56-15.png",
       "publishedAt": "2026-12-25T08:30:37Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "2705af2a05",
@@ -1370,7 +1422,7 @@
       "link": "https://happyeconews.com/protecting-island-raptors-gets-a-boost/",
       "image": "https://happyeconews.com/wp-content/uploads/2026/12/938590898_1603329045170776_6845261375805052403_n-1024x683.jpg",
       "publishedAt": "2026-12-25T07:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "a15fdb0c56",
@@ -1383,7 +1435,7 @@
       "link": "https://thebetterindia.com/sustainability/orange-lemon-peel-uses-home-winter-12938362",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/uses-of-orange-peels-2026-12-23-08-23-27.png",
       "publishedAt": "2026-12-25T05:30:37Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "6c37c63a0f",
@@ -1396,7 +1448,7 @@
       "link": "https://medicalxpress.com/news/2026-12-mitochondrial-protein-rogue-rna-unwanted.html",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-protein-inside-mitoc-3.jpg",
       "publishedAt": "2026-12-24T17:40:02Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "a3bdd0adef",
@@ -1409,7 +1461,7 @@
       "link": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
       "image": null,
       "publishedAt": "2026-12-24T16:30:59Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "edeacf0957",
@@ -1422,7 +1474,7 @@
       "link": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
       "image": null,
       "publishedAt": "2026-12-24T15:00:26Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "3da4d37fd7",
@@ -1435,7 +1487,7 @@
       "link": "https://thebetterindia.com/farming/pune-school-farming-lessons-nursery-class-8-kisan-diwas-12940449",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/farming-lessons-in-school-2026-12-23-18-11-30.png",
       "publishedAt": "2026-12-24T14:30:37Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "8fa4fd34f0",
@@ -1448,7 +1500,7 @@
       "link": "https://thebetterindia.com/changemakers/kam-foundation-sanitation-workers-livelihoods-12939824",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/kam-foundation-2026-12-24-16-34-42.jpg",
       "publishedAt": "2026-12-24T13:30:37Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "2813dfe1af",
@@ -1461,7 +1513,7 @@
       "link": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
       "image": null,
       "publishedAt": "2026-12-24T13:00:09Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "cc8142a386",
@@ -1474,7 +1526,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
       "image": null,
       "publishedAt": "2026-12-24T10:24:55Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "9f64fec960",
@@ -1487,7 +1539,7 @@
       "link": "https://happyeconews.com/philippine-blue-economy-enterprises/",
       "image": "https://happyeconews.com/wp-content/uploads/2026/11/Bangka_in_Malapascua_005-1024x768.jpg",
       "publishedAt": "2026-12-24T09:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "89116c080a",
@@ -1500,7 +1552,7 @@
       "link": "https://thebetterindia.com/parenting/sustainable-christmas-decor-baking-ideas-bangalore-family-12942773",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/28/christmas-2026-2026-12-28-17-42-07.png",
       "publishedAt": "2026-12-24T08:30:38Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "7ed9e04893",
@@ -1513,7 +1565,7 @@
       "link": "https://happyeconews.com/un-world-restoration-flagships-land-restoration/",
       "image": "https://happyeconews.com/wp-content/uploads/2026/11/20260724_UNEP-Decade-on-Ecosystem-Restoration_Kingdom-of-Saudi-Arabia-NGP_Todd-Brown_145-1024x683.jpg",
       "publishedAt": "2026-12-24T07:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "d9cee09614",
@@ -1526,7 +1578,7 @@
       "link": "https://thebetterindia.com/governance/bsf-jawans-help-punjab-farmers-border-fence-12911539",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/15/1-2026-12-15-16-17-52.png",
       "publishedAt": "2026-12-24T06:30:38Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "552ab63d30",
@@ -1539,7 +1591,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
       "image": null,
       "publishedAt": "2026-12-24T05:33:48Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "f426f1c9a1",
@@ -1552,7 +1604,7 @@
       "link": "https://thebetterindia.com/senior-citizens/tarun-sharma-yodda-eldercare-emergency-care-12937200",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/22/emergency-care-for-senior-citizens-2026-12-22-17-54-46.png",
       "publishedAt": "2026-12-24T05:30:37Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "a85e9be43a",
@@ -1565,7 +1617,7 @@
       "link": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2c3a77db8259ba27b46cd4_6b2c3a76db8259ba27b46cb6_deaf-santa-claus-frederick-maryland-featured-4.webp",
       "publishedAt": "2026-12-23T21:20:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "3c6532c2ce",
@@ -1578,7 +1630,7 @@
       "link": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
       "image": null,
       "publishedAt": "2026-12-23T19:30:49Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "58e7142af5",
@@ -1591,7 +1643,7 @@
       "link": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
       "image": null,
       "publishedAt": "2026-12-23T16:00:04Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "3ffeaf3e52",
@@ -1604,7 +1656,7 @@
       "link": "https://happyeconews.com/how-businesses-can-verify-the-environmental-claims-of-their-energy-suppliers/",
       "image": null,
       "publishedAt": "2026-12-23T15:02:53Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "b552c0eb97",
@@ -1617,7 +1669,7 @@
       "link": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
       "image": null,
       "publishedAt": "2026-12-23T14:00:12Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "87424c49c8",
@@ -1630,7 +1682,7 @@
       "link": "https://thebetterindia.com/wildlife/gandak-gharial-conservation-bihar-villagers-women-observers-12940335",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/feature-54-2026-12-23-17-58-23.png",
       "publishedAt": "2026-12-23T13:30:37Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "978de1371f",
@@ -1643,7 +1695,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
       "image": null,
       "publishedAt": "2026-12-23T12:41:56Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "d215696b10",
@@ -1656,7 +1708,7 @@
       "link": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
       "image": null,
       "publishedAt": "2026-12-23T12:30:38Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "5b3f39c626",
@@ -1669,7 +1721,7 @@
       "link": "https://thebetterindia.com/governance/gram-sabha-powers-odisha-telangana-mining-forest-rights-12939781",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/1-2026-12-23-15-26-46.png",
       "publishedAt": "2026-12-23T11:30:37Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "f308f9e1e7",
@@ -1682,7 +1734,7 @@
       "link": "https://happyeconews.com/how-north-balis-boat-captains-and-a-coastal-village-are-regrowing-broken-coral-off-lovina/",
       "image": "https://happyeconews.com/wp-content/uploads/2026/12/bdc-coral-nursery-tree-frame-divers-1024x576.jpg",
       "publishedAt": "2026-12-23T09:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "8a0060f20f",
@@ -1695,20 +1747,7 @@
       "link": "https://happyeconews.com/women-in-wildlife-conservation/",
       "image": "https://happyeconews.com/wp-content/uploads/2026/11/BeigeMinimalAestheticPhotoCollage-1024x576.webp",
       "publishedAt": "2026-12-23T09:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
-    },
-    {
-      "id": "cba81ea841",
-      "title": "Mustard Yield in Winter: Why Protecting Bees Should Be Part of India’s Farming Practices",
-      "summary": "India's rabi sowing season is presenting a mixed picture this winter. While the area under wheat and gram has declined compared with the previous year, mustard is moving in the opposite direction.",
-      "category": "environment",
-      "source": "The Better India",
-      "sourceId": "tbi",
-      "sourceUrl": "https://www.thebetterindia.com/",
-      "link": "https://thebetterindia.com/wildlife/how-bees-improve-mustard-crop-yield-india-pollination-12939402",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/feature-52-2026-12-23-13-50-05.png",
-      "publishedAt": "2026-12-23T08:25:57Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "ad1b2526e2",
@@ -1721,20 +1760,7 @@
       "link": "https://happyeconews.com/orphaned-hippo-rescued-in-kenya/",
       "image": "https://happyeconews.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-05-03-at-01.55.13.jpeg",
       "publishedAt": "2026-12-23T07:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
-    },
-    {
-      "id": "8fdc97565e",
-      "title": "From Seed Banks to Poultry: This UP School Is Teaching 75 Girls to Farm",
-      "summary": "In Paschim Gaon, a village in Uttar Pradesh, girls are doing something that was once difficult to imagine: going to school, growing crops and learning to become the next generation of agricultural leaders.",
-      "category": "community",
-      "source": "The Better India",
-      "sourceId": "tbi",
-      "sourceUrl": "https://www.thebetterindia.com/",
-      "link": "https://thebetterindia.com/videos/kisan-diwas-kids-farming-school-learning-india-uttar-pradesh-12936915",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/22/schools-teaching-children-farming-in-india-2026-12-22-17-12-43.jpeg",
-      "publishedAt": "2026-12-23T06:30:38Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "053ae9367e",
@@ -1747,7 +1773,7 @@
       "link": "https://www.goodgoodgood.co/articles/deadnames-christmas-stocking-embroidery",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2af1d0cb1f2ccafd34eca6_6b2af1cfee1bd46e937fbe47_deadnames-christmas-stocking-embroidery-featured.webp",
       "publishedAt": "2026-12-22T21:59:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "fd60b1a0e7",
@@ -1760,7 +1786,7 @@
       "link": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
       "image": null,
       "publishedAt": "2026-12-22T19:30:06Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "fce454b5ac",
@@ -1773,7 +1799,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
       "image": null,
       "publishedAt": "2026-12-22T19:08:51Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "d9040ec769",
@@ -1786,7 +1812,7 @@
       "link": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
       "image": null,
       "publishedAt": "2026-12-22T16:30:48Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "5b236d5999",
@@ -1799,7 +1825,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
       "image": null,
       "publishedAt": "2026-12-22T15:37:12Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "7a731d3d18",
@@ -1812,7 +1838,7 @@
       "link": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
       "image": null,
       "publishedAt": "2026-12-22T14:00:55Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "518b52d197",
@@ -1825,7 +1851,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
       "image": null,
       "publishedAt": "2026-12-22T13:59:40Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "d99076d1fa",
@@ -1838,7 +1864,7 @@
       "link": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
       "image": null,
       "publishedAt": "2026-12-22T13:30:33Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "2476b310fe",
@@ -1851,7 +1877,7 @@
       "link": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
       "image": null,
       "publishedAt": "2026-12-22T12:00:45Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "89c772f790",
@@ -1864,7 +1890,7 @@
       "link": "https://happyeconews.com/new-marine-species-discovered-in-argentina/",
       "image": "https://happyeconews.com/wp-content/uploads/2026/11/7-The-Argentina-Species-Discovery-Workshop-Team-1536x864-1-1024x576.png",
       "publishedAt": "2026-12-22T09:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "957e91608e",
@@ -1877,7 +1903,7 @@
       "link": "https://happyeconews.com/denmark-ending-mink-fur-farming/",
       "image": "https://happyeconews.com/wp-content/uploads/2026/11/pexels-teterin-oleg-76508254-8790665-1024x717.jpg",
       "publishedAt": "2026-12-22T07:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "a173b3fa81",
@@ -1890,7 +1916,7 @@
       "link": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b298c440f28f3a1834f3524_6b298c439fa07731b62b65c1_the-longest-table-community-potluck-nonprofit-featured.webp",
       "publishedAt": "2026-12-21T20:32:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "02b545f26d",
@@ -1903,7 +1929,7 @@
       "link": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
       "image": null,
       "publishedAt": "2026-12-21T19:30:28Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "685d37bd07",
@@ -1916,7 +1942,7 @@
       "link": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
       "image": null,
       "publishedAt": "2026-12-21T16:40:35Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "b8e5dbd594",
@@ -1929,7 +1955,7 @@
       "link": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
       "image": null,
       "publishedAt": "2026-12-21T16:30:17Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "633dd9b570",
@@ -1942,7 +1968,7 @@
       "link": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
       "image": null,
       "publishedAt": "2026-12-21T14:00:49Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "53219799b9",
@@ -1955,7 +1981,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
       "image": null,
       "publishedAt": "2026-12-21T13:00:53Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "1a485c7564",
@@ -1968,7 +1994,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
       "image": null,
       "publishedAt": "2026-12-21T12:31:27Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "6e9903abb8",
@@ -1981,7 +2007,7 @@
       "link": "https://happyeconews.com/best-protein-sources-for-people-and-the-planet/",
       "image": "https://happyeconews.com/wp-content/uploads/2026/11/pexels-osho-1633973-1024x683.jpg",
       "publishedAt": "2026-12-21T09:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "92a15eaca0",
@@ -1994,7 +2020,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
       "image": null,
       "publishedAt": "2026-12-21T08:45:11Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "0ef6a5dde3",
@@ -2007,7 +2033,7 @@
       "link": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
       "image": null,
       "publishedAt": "2026-12-21T08:00:20Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "959d823cc4",
@@ -2020,7 +2046,7 @@
       "link": "https://happyeconews.com/eib-climate-adaptation-investment-in-europe/",
       "image": "https://happyeconews.com/wp-content/uploads/2026/11/pexels-jan-van-der-wolf-11680885-24827226-1024x683.jpg",
       "publishedAt": "2026-12-21T07:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "77f6f16cf7",
@@ -2033,7 +2059,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
       "image": null,
       "publishedAt": "2026-12-21T04:01:18Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "b08151d141",
@@ -2046,7 +2072,7 @@
       "link": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
       "image": null,
       "publishedAt": "2026-12-20T17:21:55Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "1c40985d05",
@@ -2059,7 +2085,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
       "image": null,
       "publishedAt": "2026-12-20T12:30:54Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "7d90267170",
@@ -2072,7 +2098,7 @@
       "link": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/",
       "image": null,
       "publishedAt": "2026-12-19T21:24:54Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "ada98ff0ad",
@@ -2085,7 +2111,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
       "image": null,
       "publishedAt": "2026-12-19T14:39:40Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "ce62a9e9af",
@@ -2098,7 +2124,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm",
       "image": null,
       "publishedAt": "2026-12-19T13:56:59Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "60193d089c",
@@ -2111,7 +2137,7 @@
       "link": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2537fcff7c82ac029a981a_Good-News-This-Week-December-19-2026.jpg",
       "publishedAt": "2026-12-19T13:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "a04ae13b83",
@@ -2124,7 +2150,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
       "image": null,
       "publishedAt": "2026-12-19T04:11:40Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "3d4c067383",
@@ -2137,7 +2163,7 @@
       "link": "https://www.goodgoodgood.co/articles/estrangement-chosen-family-guest-essay",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b25a40efcf77194c03471c0_6b25a40da07c2db594f5034c_estrangement-chosen-family-guest-essay-featured.webp",
       "publishedAt": "2026-12-18T21:26:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "a8bf940ecc",
@@ -2150,7 +2176,7 @@
       "link": "https://www.goodgoodgood.co/articles/shelter-dog-gibson-best-friends-animal-society",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b259c6da4da14ba77d92042_6b259c6c734242a50ac4215b_shelter-dog-gibson-best-friends-animal-society-featured-2.webp",
       "publishedAt": "2026-12-18T20:51:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "a29e16f099",
@@ -2163,7 +2189,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
       "image": null,
       "publishedAt": "2026-12-18T12:40:54Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "5c133b1fc8",
@@ -2176,7 +2202,7 @@
       "link": "https://happyeconews.com/from-bottle-to-beach-how-recycling-glass-into-sand-powers-a-circular-economy/",
       "image": "https://happyeconews.com/wp-content/uploads/2026/11/pexels-cannontaler-38573343-1024x683.jpg",
       "publishedAt": "2026-12-18T09:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "482becc90c",
@@ -2189,7 +2215,7 @@
       "link": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
       "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/bat-palestine-museum.jpg",
       "publishedAt": "2026-12-18T08:00:27Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "edd3651f69",
@@ -2202,7 +2228,7 @@
       "link": "https://happyeconews.com/delacours-langur-conservation/",
       "image": "https://happyeconews.com/wp-content/uploads/2026/11/florian-delee-KM4xHuYgn18-unsplash-1024x768.jpg",
       "publishedAt": "2026-12-18T07:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "2e882446d9",
@@ -2215,7 +2241,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
       "image": null,
       "publishedAt": "2026-12-18T04:27:59Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "43150b0038",
@@ -2228,7 +2254,7 @@
       "link": "https://www.goodgoodgood.co/articles/new-study-points-of-light-volunteering-rates",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b24454fc7387764a4a4d0cd_6b24454e094abd9f5b332782_new-study-points-of-light-volunteering-rates-featured-2.webp",
       "publishedAt": "2026-12-17T20:28:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "9e1312f81e",
@@ -2241,7 +2267,7 @@
       "link": "https://www.goodgoodgood.co/articles/undam-the-klamath-river-restoration-project",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b24243629c09ac133fe995e_6b24243429c09ac133fe984b_undam-the-klamath-river-restoration-project-featured.webp",
       "publishedAt": "2026-12-17T18:07:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "4349a8f51f",
@@ -2254,7 +2280,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
       "image": null,
       "publishedAt": "2026-12-17T12:15:25Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "256b76e9a4",
@@ -2267,7 +2293,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
       "image": null,
       "publishedAt": "2026-12-17T08:16:48Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "6873597af9",
@@ -2280,7 +2306,7 @@
       "link": "https://reasonstobecheerful.world/finally-learning-to-listen-to-nature-soundscapes/",
       "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/Brian-House.jpg",
       "publishedAt": "2026-12-17T08:00:32Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "eb90202683",
@@ -2293,7 +2319,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
       "image": null,
       "publishedAt": "2026-12-17T05:57:12Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "b520a24ca3",
@@ -2306,7 +2332,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
       "image": null,
       "publishedAt": "2026-12-17T05:50:58Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "d0e734173b",
@@ -2319,7 +2345,7 @@
       "link": "https://www.goodgoodgood.co/articles/runaway-kangaroo-canada-texas-pierre",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b22dc731df8c2447623c2bb_6b22dc72ec1ae1d9b8f0bde8_runaway-kangaroo-canada-texas-pierre-featured.webp",
       "publishedAt": "2026-12-16T18:48:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "c3cd0a9081",
@@ -2332,7 +2358,7 @@
       "link": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
       "image": null,
       "publishedAt": "2026-12-16T14:00:25Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "416c45f61a",
@@ -2345,7 +2371,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
       "image": null,
       "publishedAt": "2026-12-16T12:38:32Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "bcdb4f8c6e",
@@ -2358,20 +2384,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
       "image": null,
       "publishedAt": "2026-12-16T12:03:20Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
-    },
-    {
-      "id": "fdf7667230",
-      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
-      "summary": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help scientists turn bacteria’s own need to feed against them.",
-      "category": "health",
-      "source": "ScienceDaily",
-      "sourceId": "sciencedaily",
-      "sourceUrl": "https://www.sciencedaily.com/",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
-      "image": null,
-      "publishedAt": "2026-12-16T11:12:40Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "2474572293",
@@ -2384,7 +2397,7 @@
       "link": "https://www.goodgoodgood.co/articles/apple-app-store-hearing-buddy-awards",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b21a551f62d4b83a5d65066_6b21a5502d47bcd914662103_apple-app-store-hearing-buddy-awards-featured.webp",
       "publishedAt": "2026-12-15T20:42:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "d474ffee61",
@@ -2397,7 +2410,7 @@
       "link": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
       "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/chef-trillis-visit-3-scaled.jpg",
       "publishedAt": "2026-12-14T08:00:38Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "506955fc25",
@@ -2410,7 +2423,7 @@
       "link": "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/",
       "image": null,
       "publishedAt": "2026-12-12T13:00:14Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "9e0e0ba103",
@@ -2423,7 +2436,7 @@
       "link": "https://www.goodgoodgood.co/articles/good-news-this-week-december-12-2026",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1c094e3a0d98507f43889d_Good-News-This-Week-December-12-2026.jpg",
       "publishedAt": "2026-12-12T08:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "05718f9d0e",
@@ -2436,7 +2449,7 @@
       "link": "https://www.goodgoodgood.co/articles/after-the-beep-anonymous-voice-mail-kindness",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1c729d0a7ad7e8d439c1a7_6b1c729cc49d7c76f0520609_after-the-beep-anonymous-voice-mail-kindness-featured.webp",
       "publishedAt": "2026-12-11T22:04:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "07ef0825c4",
@@ -2449,7 +2462,7 @@
       "link": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
       "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/The-southern-wall-of-a-PSH-building-Ray-is-building-Pic-courtesy-Shubham-Ray.jpeg",
       "publishedAt": "2026-12-11T08:00:28Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "962562b3d9",
@@ -2462,7 +2475,7 @@
       "link": "https://www.goodgoodgood.co/articles/brazil-i-brake-for-animals-campaign",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1b21b88ad80a4a4a4646d8_6b1b21b7412720d259745e72_brazil-i-brake-for-animals-campaign-featured.webp",
       "publishedAt": "2026-12-10T22:13:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "994918e5fd",
@@ -2475,7 +2488,7 @@
       "link": "https://www.goodgoodgood.co/articles/mckenna-grace-hunger-games-childrens-hospital",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1ae53058ca3b7e910a8a9d_6b1ae52f9843e9d5b6a05168_mckenna-grace-hunger-games-childrens-hospital-featured.webp",
       "publishedAt": "2026-12-10T17:57:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "11d6693b1a",
@@ -2488,7 +2501,7 @@
       "link": "https://reasonstobecheerful.world/montana-college-microcredentials/",
       "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/HE-montana-workforce-training-1-1.jpg",
       "publishedAt": "2026-12-10T15:53:44Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "0268426d8c",
@@ -2501,7 +2514,7 @@
       "link": "https://www.goodgoodgood.co/articles/electric-vehicles-outselling-gas-europe",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1ac31aedaf3a7db50c9544_6b1ac317ac2dea16374a45c3_electric-vehicles-outselling-gas-europe-featured.jpeg",
       "publishedAt": "2026-12-10T15:29:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "ae2147728c",
@@ -2514,7 +2527,7 @@
       "link": "https://www.goodgoodgood.co/articles/megadeth-savage-lands-nonprofit-new-song",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1ac052e0261a0d47d11084_6b1ac0504b2683d19e3f60ed_megadeth-savage-lands-nonprofit-new-song-featured.webp",
       "publishedAt": "2026-12-10T15:29:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "f90227e574",
@@ -2527,7 +2540,7 @@
       "link": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
       "image": null,
       "publishedAt": "2026-12-09T12:30:04Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "86a215ea36",
@@ -2540,7 +2553,7 @@
       "link": "https://www.goodgoodgood.co/articles/endangered-species-bali-myna",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1710dad7ab8a191623173e_6b1710d80ba135a44e8c1471_endangered-species-bali-myna-featured.webp",
       "publishedAt": "2026-12-07T20:05:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "e385341415",
@@ -2553,7 +2566,7 @@
       "link": "https://www.goodgoodgood.co/articles/record-number-latinas-congress",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b16d6c436292aa130a8dd43_6b16d6c2c9fd7b589333fe61_latinas-congress-featured.webp",
       "publishedAt": "2026-12-07T15:55:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "2998832b3d",
@@ -2566,7 +2579,7 @@
       "link": "https://www.goodgoodgood.co/articles/ai-photography-humpback-whales-rio-brazil",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b16d018b9fb05ea7ebcbbc1_6b16cfe506279ecd5450a42a_ai-photography-humpback-whales-rio-brazil-featured.jpeg",
       "publishedAt": "2026-12-07T15:38:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "9db8bebc25",
@@ -2579,7 +2592,7 @@
       "link": "https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b12baa82b279855b0a50207_Good-News-This-Week-December-05-2026.jpg",
       "publishedAt": "2026-12-05T13:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "388275346d",
@@ -2592,7 +2605,7 @@
       "link": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b132a6605a6de3521bcda4a_6b132a65e3b5ef1afd835a7d_jewish-nonprofit-solar-power-hanukkah-featured-3.webp",
       "publishedAt": "2026-12-04T21:07:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "d7ca13c032",
@@ -2605,7 +2618,7 @@
       "link": "https://www.goodgoodgood.co/articles/rare-muscular-dystrophy-breakthrough-treatment-woods",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b11ce9616ddb428f40fcebc_6b11ce95e2e8e65d2720425f_rare-muscular-dystrophy-breakthrough-treatment-woods-featured-4.webp",
       "publishedAt": "2026-12-03T21:02:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "5283c2b8e9",
@@ -2618,7 +2631,7 @@
       "link": "https://www.goodgoodgood.co/articles/endangered-species-kansas-black-footed-ferrets",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b109b99867168a9f18c5bf8_6b109b9803a24974221e47be_endangered-species-kansas-black-footed-ferrets-featured.webp",
       "publishedAt": "2026-12-03T15:06:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "a46cc13e04",
@@ -2631,7 +2644,7 @@
       "link": "https://www.goodgoodgood.co/articles/mr-beast-mark-rober-youtube-water-aid",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b0f0165b4fb935093d91d54_6b0f016327f4cb1981a3dc0e_mr-beast-mark-rober-youtube-water-aid-featured.webp",
       "publishedAt": "2026-12-01T21:45:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "1ea9c2d116",
@@ -2644,7 +2657,7 @@
       "link": "https://www.goodgoodgood.co/articles/indigenous-elders-storytelling-holograms",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b0de08aa67db50a0d1e5605_6b0de0884a0b40ef9daca505_indigenous-elders-storytelling-holograms-featured.webp",
       "publishedAt": "2026-12-01T16:04:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "63d4d3cdec",
@@ -2657,7 +2670,7 @@
       "link": "https://www.goodgoodgood.co/articles/mexico-animal-welfare-law-sentient",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b0dc6ca0ebbd777986124b6_6b0dc6c93d5d3baa673c7d96_mexico-animal-welfare-law-sentient-featured.webp",
       "publishedAt": "2026-11-30T22:20:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "aa029508e1",
@@ -2670,7 +2683,7 @@
       "link": "https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/",
       "image": null,
       "publishedAt": "2026-11-28T16:30:11Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "0cf300e6e2",
@@ -2683,7 +2696,7 @@
       "link": "https://www.goodgoodgood.co/articles/good-news-this-week-november-28-2026",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b093606fc58a170c2a2a2a7_Good-News-This-Week-November-28-2026.jpg",
       "publishedAt": "2026-11-28T13:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "c6bdf87729",
@@ -2696,7 +2709,7 @@
       "link": "https://www.goodnewsnetwork.org/2-of-the-worlds-largest-rice-producers-ban-toxic-pesticide-linked-to-suicide/",
       "image": null,
       "publishedAt": "2026-11-27T20:00:43Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "6a1283c91e",
@@ -2709,7 +2722,7 @@
       "link": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
       "image": null,
       "publishedAt": "2026-11-26T14:00:54Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "555fead683",
@@ -2722,7 +2735,7 @@
       "link": "https://www.goodgoodgood.co/articles/tacoma-washington-animal-shelter-thanksgiving",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b0736cf184722d706a750d7_6b0736cdde020340f06f7220_tacoma-washington-animal-shelter-thanksgiving-featured-2.webp",
       "publishedAt": "2026-11-25T19:38:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "1dc03cb34a",
@@ -2735,7 +2748,7 @@
       "link": "https://www.goodgoodgood.co/articles/hopi-schools-native-foods",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b073564232f27a95a3d4e1e_6b0735582af86f9074845a39_hopi-schools-native-foods-featured.jpeg",
       "publishedAt": "2026-11-25T19:23:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "7dceac36e5",
@@ -2748,7 +2761,7 @@
       "link": "https://www.goodgoodgood.co/articles/bolivian-andes-indigenous-women",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b0715e046bf2f4fd72c4521_6b0715cf97c0cfe0475cb87f_bolivian-andes-indigenous-women-plant-trees-water-featured.jpeg",
       "publishedAt": "2026-11-25T17:15:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "e060ade9c5",
@@ -2761,7 +2774,7 @@
       "link": "https://www.goodgoodgood.co/articles/be-seen-vending-machines-homeless-help",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b05f1073fbbbf8f1ada1f40_6b05f1069a5f5d63a44a8f11_be-seen-vending-machines-homeless-help-featured.webp",
       "publishedAt": "2026-11-24T20:44:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "b63ab248eb",
@@ -2774,7 +2787,7 @@
       "link": "https://www.goodgoodgood.co/articles/avengers-doomsday-native-american-lakota-dub",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b05cbccb6e6fedebdf0b15c_6b05cbcb914187ab7d91ac24_screenshot-2026-11-24-at-11-46-37-am-featured.webp",
       "publishedAt": "2026-11-24T20:43:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "bf27f4f07c",
@@ -2787,7 +2800,7 @@
       "link": "https://www.goodnewsnetwork.org/major-success-sees-viral-infections-fall-68-in-brazil-after-releasing-wolbachia-infected-mosquitoes/",
       "image": null,
       "publishedAt": "2026-11-24T20:29:57Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "58bcb5b9d4",
@@ -2800,7 +2813,7 @@
       "link": "https://www.goodgoodgood.co/articles/local-libraries-streaming-costs-free-movies",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b05af711cdd28a9aca65f94_6b05af7000ebaf7a6ecb7d1c_local-libraries-streaming-costs-free-movies-featured-2.webp",
       "publishedAt": "2026-11-24T15:42:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "e0f20388d3",
@@ -2813,7 +2826,7 @@
       "link": "https://www.goodgoodgood.co/articles/cursive-dying-art-form-volunteers-letters",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b04b0c258e39764804b40f7_6b04b0c1208d13d06c68736f_cursive-dying-art-form-volunteers-letters-featured.webp",
       "publishedAt": "2026-11-24T13:42:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "8a3ca0e0b3",
@@ -2826,7 +2839,7 @@
       "link": "https://www.goodgoodgood.co/articles/black-artists-mapmaking-cartography",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b04a8732286e55b7f593806_6b04a8721e5ae8ee5153847d_screenshot-2026-11-23-at-3-38-02-pm-featured.webp",
       "publishedAt": "2026-11-24T03:34:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "317807a9c8",
@@ -2839,7 +2852,7 @@
       "link": "https://www.goodnewsnetwork.org/new-way-to-treat-severe-thumb-arthritis-with-joint-replacement/",
       "image": null,
       "publishedAt": "2026-11-23T01:55:12Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "20ff38f0dc",
@@ -2852,7 +2865,7 @@
       "link": "https://www.goodnewsnetwork.org/the-first-museum-built-in-a-childrens-hospital-fulfills-dying-boys-wish/",
       "image": null,
       "publishedAt": "2026-11-22T18:41:56Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "b75600cf96",
@@ -2865,7 +2878,7 @@
       "link": "https://www.goodnewsnetwork.org/drug-may-actually-cure-high-blood-pressure-caused-by-hormones/",
       "image": null,
       "publishedAt": "2026-11-22T14:58:57Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "02b657a45b",
@@ -2878,7 +2891,7 @@
       "link": "https://www.goodgoodgood.co/articles/gta-be-a-good-partner",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b0204c67a6a000417d4b06a_6b0204bf197ed8cfd981041d_gta-be-a-good-partner-featured.jpeg",
       "publishedAt": "2026-11-21T20:54:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "2d6f1bfcd9",
@@ -2891,7 +2904,7 @@
       "link": "https://www.goodnewsnetwork.org/first-human-trial-to-slash-bad-cholesterol-by-50pt-with-one-crispr-injection/",
       "image": null,
       "publishedAt": "2026-11-21T14:24:30Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "6a9ae9b521",
@@ -2904,7 +2917,7 @@
       "link": "https://www.goodgoodgood.co/articles/good-news-this-week-november-21-2026",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b005b9ac86c79842b548fd7_Good-News-This-Week-November-21-2026.jpg",
       "publishedAt": "2026-11-21T13:00:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "e4dca472fe",
@@ -2917,7 +2930,7 @@
       "link": "https://www.goodgoodgood.co/articles/allison-raskin-ocd-compulsively-yours-romcom",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6aff5e8d8fa1068542a1b154_allison-raskin-compulsively-yours.png",
       "publishedAt": "2026-11-19T23:08:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "145f742097",
@@ -2930,7 +2943,7 @@
       "link": "https://www.goodgoodgood.co/articles/toronto-chef-food-bank-maddy-goldberg",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6aff32737a9297858cf434e0_toronto-chef-food-bank-maddy-goldberg-featured.webp",
       "publishedAt": "2026-11-19T17:56:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "f78be4f7da",
@@ -2943,7 +2956,7 @@
       "link": "https://www.goodgoodgood.co/articles/endangered-species-peacock-pheasant-chicks",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6afe0d569c31ec067428cf5f_endangered-species-peacock-pheasant-chicks-featured.webp",
       "publishedAt": "2026-11-19T14:33:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "7239b5ad28",
@@ -2956,7 +2969,7 @@
       "link": "https://www.goodnewsnetwork.org/scientists-cure-deadly-brain-tumors-in-every-mouse-tested-with-new-cancer-therapy/",
       "image": null,
       "publishedAt": "2026-11-18T12:30:20Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "2eafe5849c",
@@ -2969,7 +2982,7 @@
       "link": "https://www.goodgoodgood.co/articles/good-actions-inspiration-new-study",
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6afc744008d08c110488b021_good-actions-inspiration-new-study-featured%20(1).webp",
       "publishedAt": "2026-11-17T15:36:00Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     },
     {
       "id": "5543387245",
@@ -2982,7 +2995,7 @@
       "link": "https://www.goodnewsnetwork.org/world-first-bone-marrow-transplant-successfully-treats-non-malignant-disease/",
       "image": null,
       "publishedAt": "2026-11-15T20:32:08Z",
-      "curatedAt": "2026-12-29T20:08:53Z"
+      "curatedAt": "2026-12-30T06:49:16Z"
     }
   ]
 }
